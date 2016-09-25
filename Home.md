@@ -8,3 +8,10 @@ Hola a todos, esta es la wiki del proyecto que tenemos que llevar acabo juntos. 
 5. En el caso de que no se haya hecho ningún cambio en la rama develop se hace un **merge** entre la rama que estéis trabajando y la rama develop y seguir con el paso 7.
 6. En el caso de que se haya cambiado algo de la rama develop, primero hay que hacer un **merge** de la **rama develop hacia la tuya**, no al revés. Una vez hecho esto hay que revisar que todo funcione correctamente y que no haya conflictos. Si todo va bien se hace un **merge** entre la rama que estéis trabajando y la rama develop
 7. Se hace un **push** de los cambios
+
+Teniendo en cuenta este recordatorio, se va a proceder a explicar las nuevas features:
+Feature 1: Point
+Feature 2: User
+Feature 3: DecimalCollection
+Feature 4: Fraction
+
