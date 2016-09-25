@@ -8,3 +8,5 @@ Lo que se va a añadir a esta clase son unos métodos para poder cambiar los val
 * _setY_: modifica la coordenada Y
 
 Ambos métodos reciben un entero como parámetro y sustituirán el valor original de la coordenada por ese valor pasado por parámetro
+
+Además de esto, se tiene que incluir un pequeño test en la clase UserTest para comprobar que funciona correctamente este método
