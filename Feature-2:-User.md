@@ -7,3 +7,5 @@ Lo que se va a añadir a esta clase es un método que muestre el nombre completo
 * _getNombreMayusculas_
 
 Este método devolverá una cadena de caracteres con el nombre completo del usuario con todas las letras mayúsculas.
+
+Además de esto, se tiene que incluir un pequeño test en la clase UserTest para comprobar que funciona correctamente este método
