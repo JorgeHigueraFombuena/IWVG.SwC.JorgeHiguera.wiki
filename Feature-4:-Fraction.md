@@ -1,0 +1,29 @@
+# Feature 4: Fraction
+
+Esta mejora se basa en la clase **Fraction**. A continuación se va a explicar qué es lo que se tiene que cambiar
+
+## Qué es lo que se va a cambiar
+
+En esta clase se van a realizar tres modificaciones
+
+### Feature suma
+Esta mejora trata de sumar dos fracciones. Para ello se va a crear un método llamado:
+
+* suma
+
+Este método recibirá un objeto **Fraction** y hará la suma de las fracciones
+
+### Feature resta
+Esta mejora trata de restar dos fracciones. Para ello se va a crear un método llamado:
+
+* resta
+
+Este método recibirá un objeto **Fraction** y hará la resta de las fracciones de la siguiente manera: fraccionActual - fraccionParametro. De tal manera que hará la resta de la fracción del objeto actual menos la fracción pasada por parámetro.
+
+
+### Feature multiplica
+Esta mejora trata de multiplicar dos fracciones. Para ello se va a crear un método llamado:
+
+* multiplica
+
+Este método recibirá un objeto **Fraction** y hará la multiplicación de las fracciones.
