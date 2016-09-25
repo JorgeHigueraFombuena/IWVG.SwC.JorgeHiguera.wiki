@@ -11,8 +11,8 @@ Hola a todos, esta es la wiki del proyecto que tenemos que llevar acabo juntos. 
 
 Teniendo en cuenta este recordatorio, se va a proceder a explicar las nuevas features:
 
-1. Feature 1: Point
-2. Feature 2: User
-3. Feature 3: DecimalCollection
-4. Feature 4: Fraction
+1. [Feature 1: Point](https://github.com/JorgeHigueraFombuena/IWVG.SwC.JorgeHiguera/wiki/Feature-1:-Point)
+2. [Feature 2: User](https://github.com/JorgeHigueraFombuena/IWVG.SwC.JorgeHiguera/wiki/Feature-2:-User)
+3. [Feature 3: DecimalCollection](https://github.com/JorgeHigueraFombuena/IWVG.SwC.JorgeHiguera/wiki/Feature-3:-DecimalCollection)
+4. [Feature 4: Fraction](https://github.com/JorgeHigueraFombuena/IWVG.SwC.JorgeHiguera/wiki/Feature-4:-Fraction)
 
