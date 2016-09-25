@@ -7,3 +7,5 @@ Lo que se va a añadir a esta clase es un método que devolverá el menor númer
 * _minor_
 
 Este método devolverá un decimal con el menor número de la colección.
+
+Además de esto, se tiene que incluir un pequeño test en la clase UserTest para comprobar que funciona correctamente este método
