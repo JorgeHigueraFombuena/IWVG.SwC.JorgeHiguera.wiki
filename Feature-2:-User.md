@@ -1,1 +1,9 @@
 # Feature 2: User
+Esta mejora se basa en la clase **User**. A continuación se va a explicar qué es lo que se tiene que cambiar
+
+## Qué es lo que se va a cambiar
+Lo que se va a añadir a esta clase es un método que muestre el nombre completo con todas las letras mayúsculas. El método se llamará:
+
+* getNombreMayusculas
+
+Este método devolverá una cadena de caracteres con el nombre completo del usuario con todas las letras mayúsculas.
