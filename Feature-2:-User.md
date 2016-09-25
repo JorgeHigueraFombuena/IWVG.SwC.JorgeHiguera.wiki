@@ -4,6 +4,6 @@ Esta mejora se basa en la clase **User**. A continuación se va a explicar qué 
 ## Qué es lo que se va a cambiar
 Lo que se va a añadir a esta clase es un método que muestre el nombre completo con todas las letras mayúsculas. El método se llamará:
 
-* getNombreMayusculas
+* _getNombreMayusculas_
 
 Este método devolverá una cadena de caracteres con el nombre completo del usuario con todas las letras mayúsculas.
