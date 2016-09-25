@@ -10,8 +10,9 @@ Hola a todos, esta es la wiki del proyecto que tenemos que llevar acabo juntos. 
 7. Se hace un **push** de los cambios
 
 Teniendo en cuenta este recordatorio, se va a proceder a explicar las nuevas features:
-Feature 1: Point
-Feature 2: User
-Feature 3: DecimalCollection
-Feature 4: Fraction
+
+1. Feature 1: Point
+2. Feature 2: User
+3. Feature 3: DecimalCollection
+4. Feature 4: Fraction
 
